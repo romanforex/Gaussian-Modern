@@ -2,6 +2,44 @@
 
 **Release 0.108 · 18 October 2026**
 
+## Unreleased lowercase corrections and Th ligature · 21 November 2026
+
+- In the upright Regular and Semibold, 12 base letters changed outline
+  (d g h j k m n p q r s u) together with their 16 accented forms (ń ň ñ ŕ ř
+  ś š ş ú û ü ù ű ů ď ğ), 28 glyphs per style. The new `T_h` ligature brings
+  both styles to 312 glyphs. Unicode mappings and every advance width are
+  unchanged. Left side bearings change only where ink used to reach further
+  left: the Semibold p's looped tip (+9 units) and the s's bulging lower
+  terminal (+6 Regular, +2 Semibold); u and the Semibold k move by 1–2 units.
+  Italic and Semibold Italic are byte-identical to the previous build.
+- Gaussian Modern Math: the 120 copies of those letters (upright and bold,
+  accented, `ssty1`/`ssty2`) take the same outlines, scaled as before.
+  `build_native_unicode.py` then rebuilt the 50 native glyphs that use them
+  (for example ņ ŗ ũ ư ș ķ ģ ŋ, and the sans and monospace d h k m s u, which
+  are fitted to the base letters' heights). The MATH table, cmap and widths
+  are unchanged, and the math generators leave the committed sources intact.
+- `source/validate.py` now requires every head serif of r n m u p j h k d (and
+  the math font's upright and bold copies) to have a level top meeting a
+  vertical tip face, and requires `T h` to form `T_h` in `liga`. Both checks
+  reject all of the previous outlines and pass the rebuilt OTF, TTF and
+  Type 1 fonts. JSON and UFO sources agree, and identity checks pass.
+- Before/after shaping of every pair of ASCII and common accented letters
+  involving a changed glyph (2,472 pairs per style, with kerning) finds no new
+  ink overlaps; one previous overlap per style is gone.
+- Type 1 fonts and TeX files were rebuilt with FontForge 20230101 and LCDF
+  Typetools 2.110; the unchanged italic faces are byte-identical. Regular and
+  Semibold AFMs gain the `T_h` ligature and 55 and 46 kerning pairs; their TFM
+  and VF files use a new encoding, `a_7whfjk.enc`, which is T1 with `T_h` in
+  the otherwise empty Eng slot. pdfLaTeX sets the ligature for "Th", and
+  `T{}h` keeps the letters separate. `t1lint` and `scripts/check_type1.py`
+  pass.
+- `tests/lowercase-corrections.tex` compiles with XeLaTeX and LuaLaTeX
+  without missing characters, warnings or overfull boxes; the existing
+  proofs and the pdfLaTeX Type 1 smoke test also pass. See the
+  [before/after comparison](docs/lowercase-corrections-comparison.png), the
+  [enlarged outlines](docs/lowercase-corrections-outlines.png) and the
+  [heading- and reading-size proof](docs/lowercase-corrections-proof.pdf).
+
 ## Unreleased Semibold h correction · 27 October 2026
 
 - The inner ascender of upright Semibold `h` is now a straight edge from the

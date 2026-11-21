@@ -1,0 +1,51 @@
+\documentclass[12pt]{article}
+\usepackage[margin=18mm]{geometry}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{GaussianModern-Regular.otf}[
+  Path=../fonts/otf/,
+  BoldFont=GaussianModern-Semibold.otf]
+\setmathfont{GaussianModernMath-Regular.otf}[Path=../fonts/otf/]
+\tracinglostchars=2
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\correctionsproof}[1]{%
+  {\fontsize{60}{68}\selectfont #1{rn sees Gauge}\par
+   #1{Equivariant}\par
+   #1{Path-dependent}\par
+   #1{The}\quad{\addfontfeature{Ligatures=NoCommon}#1{The}}\par}
+  \medskip
+  {\fontsize{36}{44}\selectfont #1{r n m u p j \quad h d k \quad s g q}\par}
+  \medskip
+  #1{The equivariant gauge sees a path-dependent kernel; the
+     modern rn and qu pairs stay open.}\par
+  {\fontsize{10}{13}\selectfont
+   #1{The equivariant gauge sees a path-dependent kernel; the
+      modern rn and qu pairs stay open. Thus the theorem holds.}\par}}
+\begin{document}
+Gaussian Modern: lowercase corrections, Regular\par
+\bigskip
+\correctionsproof{\textmd}
+\bigskip
+Accented and combining forms: ń ň ñ ŕ ř ú ü ű ů ś š ş ď ğ\quad
+h́ ḱ ṕ q̇ m̄ ŗ\par
+\newpage
+Gaussian Modern: lowercase corrections, Semibold\par
+\bigskip
+\correctionsproof{\textbf}
+\bigskip
+\textbf{Accented and combining forms: ń ň ñ ŕ ř ú ü ű ů ś š ş ď ğ\quad
+h́ ḱ ṕ q̇ m̄ ŗ}\par
+\bigskip
+Mathematical upright and bold letters, including script and scriptscript:\par
+\[
+  \symup{r n m u p j h d k s g q}
+  \qquad
+  \symbf{r n m u p j h d k s g q}
+\]
+\[
+  \symup{n}_{\symup{n}_{\symup{n}}} + \symbf{h}_{\symbf{d}_{\symbf{k}}}
+  + \symup{s}_{\symup{g}_{\symup{q}}}
+  \qquad \hat{\symup{u}} \quad \tilde{\symbf{n}}
+\]
+\end{document}

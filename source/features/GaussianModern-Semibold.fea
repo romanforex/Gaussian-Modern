@@ -6,6 +6,7 @@ feature liga {
   sub f f by ff;
   sub f i by fi;
   sub f l by fl;
+  sub T h by T_h;
 } liga;
 @AboveMarks = [uni0300 uni0301 uni0302 uni0303 uni0304 uni0306 uni0307 uni0308 uni030A uni030B uni030C];
 feature ccmp { sub i' @AboveMarks by dotlessi; } ccmp;
@@ -25,6 +26,7 @@ feature kern {
   pos A Otilde -54;
   pos A Q -54;
   pos A T -71;
+  pos A T_h -71;
   pos A Tcaron -71;
   pos A Tcedilla -71;
   pos A U -38;
@@ -96,6 +98,7 @@ feature kern {
   pos Aacute Otilde -54;
   pos Aacute Q -54;
   pos Aacute T -71;
+  pos Aacute T_h -71;
   pos Aacute Tcaron -71;
   pos Aacute Tcedilla -71;
   pos Aacute U -38;
@@ -167,6 +170,7 @@ feature kern {
   pos Abreve Otilde -54;
   pos Abreve Q -54;
   pos Abreve T -71;
+  pos Abreve T_h -71;
   pos Abreve Tcaron -71;
   pos Abreve Tcedilla -71;
   pos Abreve U -38;
@@ -238,6 +242,7 @@ feature kern {
   pos Acircumflex Otilde -54;
   pos Acircumflex Q -54;
   pos Acircumflex T -71;
+  pos Acircumflex T_h -71;
   pos Acircumflex Tcaron -71;
   pos Acircumflex Tcedilla -71;
   pos Acircumflex U -38;
@@ -309,6 +314,7 @@ feature kern {
   pos Adieresis Otilde -54;
   pos Adieresis Q -54;
   pos Adieresis T -71;
+  pos Adieresis T_h -71;
   pos Adieresis Tcaron -71;
   pos Adieresis Tcedilla -71;
   pos Adieresis U -38;
@@ -380,6 +386,7 @@ feature kern {
   pos Agrave Otilde -54;
   pos Agrave Q -54;
   pos Agrave T -71;
+  pos Agrave T_h -71;
   pos Agrave Tcaron -71;
   pos Agrave Tcedilla -71;
   pos Agrave U -38;
@@ -451,6 +458,7 @@ feature kern {
   pos Aogonek Otilde -54;
   pos Aogonek Q -54;
   pos Aogonek T -71;
+  pos Aogonek T_h -71;
   pos Aogonek Tcaron -71;
   pos Aogonek Tcedilla -71;
   pos Aogonek U -38;
@@ -522,6 +530,7 @@ feature kern {
   pos Aring Otilde -54;
   pos Aring Q -55;
   pos Aring T -72;
+  pos Aring T_h -72;
   pos Aring Tcaron -72;
   pos Aring Tcedilla -72;
   pos Aring U -38;
@@ -593,6 +602,7 @@ feature kern {
   pos Atilde Otilde -54;
   pos Atilde Q -54;
   pos Atilde T -71;
+  pos Atilde T_h -71;
   pos Atilde Tcaron -71;
   pos Atilde Tcedilla -71;
   pos Atilde U -38;
@@ -726,6 +736,7 @@ feature kern {
   pos D Atilde -57;
   pos D J -27;
   pos D T -17;
+  pos D T_h -17;
   pos D Tcaron -17;
   pos D Tcedilla -17;
   pos D V -54;
@@ -747,6 +758,7 @@ feature kern {
   pos Dcaron Atilde -57;
   pos Dcaron J -27;
   pos Dcaron T -17;
+  pos Dcaron T_h -17;
   pos Dcaron Tcaron -17;
   pos Dcaron Tcedilla -17;
   pos Dcaron V -54;
@@ -919,6 +931,7 @@ feature kern {
   pos G Aring -12;
   pos G Atilde -12;
   pos G T -29;
+  pos G T_h -29;
   pos G Tcaron -29;
   pos G Tcedilla -29;
   pos G V -24;
@@ -936,6 +949,7 @@ feature kern {
   pos Gbreve Aring -12;
   pos Gbreve Atilde -12;
   pos Gbreve T -29;
+  pos Gbreve T_h -29;
   pos Gbreve Tcaron -29;
   pos Gbreve Tcedilla -29;
   pos Gbreve V -24;
@@ -953,6 +967,7 @@ feature kern {
   pos Germandbls Aring -12;
   pos Germandbls Atilde -12;
   pos Germandbls T -7;
+  pos Germandbls T_h -7;
   pos Germandbls Tcaron -7;
   pos Germandbls Tcedilla -7;
   pos Germandbls U -9;
@@ -1057,6 +1072,7 @@ feature kern {
   pos L Ohungarumlaut -15;
   pos L Otilde -15;
   pos L T -81;
+  pos L T_h -81;
   pos L Tcaron -81;
   pos L Tcedilla -81;
   pos L U -34;
@@ -1092,6 +1108,7 @@ feature kern {
   pos Lacute Ohungarumlaut -15;
   pos Lacute Otilde -15;
   pos Lacute T -81;
+  pos Lacute T_h -81;
   pos Lacute Tcaron -81;
   pos Lacute Tcedilla -81;
   pos Lacute U -34;
@@ -1127,6 +1144,7 @@ feature kern {
   pos Lcaron Ohungarumlaut -14;
   pos Lcaron Otilde -14;
   pos Lcaron T -79;
+  pos Lcaron T_h -79;
   pos Lcaron Tcaron -79;
   pos Lcaron Tcedilla -79;
   pos Lcaron U -33;
@@ -1162,6 +1180,7 @@ feature kern {
   pos Lslash Ohungarumlaut -15;
   pos Lslash Otilde -15;
   pos Lslash T -80;
+  pos Lslash T_h -80;
   pos Lslash Tcaron -80;
   pos Lslash Tcedilla -80;
   pos Lslash U -33;
@@ -1266,6 +1285,7 @@ feature kern {
   pos O Atilde -54;
   pos O J -12;
   pos O T -20;
+  pos O T_h -20;
   pos O Tcaron -20;
   pos O Tcedilla -20;
   pos O V -50;
@@ -1287,6 +1307,7 @@ feature kern {
   pos Oacute Atilde -54;
   pos Oacute J -12;
   pos Oacute T -20;
+  pos Oacute T_h -20;
   pos Oacute Tcaron -20;
   pos Oacute Tcedilla -20;
   pos Oacute V -50;
@@ -1308,6 +1329,7 @@ feature kern {
   pos Ocircumflex Atilde -54;
   pos Ocircumflex J -12;
   pos Ocircumflex T -20;
+  pos Ocircumflex T_h -20;
   pos Ocircumflex Tcaron -20;
   pos Ocircumflex Tcedilla -20;
   pos Ocircumflex V -50;
@@ -1329,6 +1351,7 @@ feature kern {
   pos Odieresis Atilde -54;
   pos Odieresis J -12;
   pos Odieresis T -20;
+  pos Odieresis T_h -20;
   pos Odieresis Tcaron -20;
   pos Odieresis Tcedilla -20;
   pos Odieresis V -50;
@@ -1350,6 +1373,7 @@ feature kern {
   pos Ograve Atilde -54;
   pos Ograve J -12;
   pos Ograve T -20;
+  pos Ograve T_h -20;
   pos Ograve Tcaron -20;
   pos Ograve Tcedilla -20;
   pos Ograve V -50;
@@ -1371,6 +1395,7 @@ feature kern {
   pos Ohungarumlaut Atilde -54;
   pos Ohungarumlaut J -12;
   pos Ohungarumlaut T -20;
+  pos Ohungarumlaut T_h -20;
   pos Ohungarumlaut Tcaron -20;
   pos Ohungarumlaut Tcedilla -20;
   pos Ohungarumlaut V -50;
@@ -1392,6 +1417,7 @@ feature kern {
   pos Otilde Atilde -54;
   pos Otilde J -12;
   pos Otilde T -20;
+  pos Otilde T_h -20;
   pos Otilde Tcaron -20;
   pos Otilde Tcedilla -20;
   pos Otilde V -50;
@@ -1475,6 +1501,7 @@ feature kern {
   pos R Ohungarumlaut -27;
   pos R Otilde -27;
   pos R T -46;
+  pos R T_h -46;
   pos R Tcaron -46;
   pos R Tcedilla -46;
   pos R U -34;
@@ -1544,6 +1571,7 @@ feature kern {
   pos Racute Ohungarumlaut -27;
   pos Racute Otilde -27;
   pos Racute T -46;
+  pos Racute T_h -46;
   pos Racute Tcaron -46;
   pos Racute Tcedilla -46;
   pos Racute U -34;
@@ -1613,6 +1641,7 @@ feature kern {
   pos Rcaron Ohungarumlaut -27;
   pos Rcaron Otilde -27;
   pos Rcaron T -46;
+  pos Rcaron T_h -46;
   pos Rcaron Tcaron -46;
   pos Rcaron Tcedilla -46;
   pos Rcaron U -34;
@@ -1669,6 +1698,7 @@ feature kern {
   pos S Aring -17;
   pos S Atilde -17;
   pos S T -10;
+  pos S T_h -10;
   pos S Tcaron -10;
   pos S Tcedilla -10;
   pos S U -12;
@@ -1699,6 +1729,7 @@ feature kern {
   pos Sacute Aring -17;
   pos Sacute Atilde -17;
   pos Sacute T -10;
+  pos Sacute T_h -10;
   pos Sacute Tcaron -10;
   pos Sacute Tcedilla -10;
   pos Sacute U -12;
@@ -1729,6 +1760,7 @@ feature kern {
   pos Scaron Aring -17;
   pos Scaron Atilde -17;
   pos Scaron T -10;
+  pos Scaron T_h -10;
   pos Scaron Tcaron -10;
   pos Scaron Tcedilla -10;
   pos Scaron U -12;
@@ -1759,6 +1791,7 @@ feature kern {
   pos Scedilla Aring -17;
   pos Scedilla Atilde -17;
   pos Scedilla T -10;
+  pos Scedilla T_h -10;
   pos Scedilla Tcaron -10;
   pos Scedilla Tcedilla -10;
   pos Scedilla U -12;
@@ -1832,6 +1865,7 @@ feature kern {
   pos T fl -12;
   pos T g -73;
   pos T gbreve -37;
+  pos T h 20;
   pos T hyphen -72;
   pos T n -12;
   pos T nacute -6;
@@ -2942,6 +2976,7 @@ feature kern {
   pos f Racute 18;
   pos f Rcaron 18;
   pos f T 30;
+  pos f T_h 30;
   pos f Tcaron 30;
   pos f Tcedilla 30;
   pos f U 28;
@@ -3012,6 +3047,7 @@ feature kern {
   pos hyphen Aring -19;
   pos hyphen Atilde -19;
   pos hyphen T -48;
+  pos hyphen T_h -48;
   pos hyphen Tcaron -48;
   pos hyphen Tcedilla -48;
   pos hyphen V -33;
@@ -3037,22 +3073,27 @@ feature kern {
   pos k otilde -14;
   pos m v -11;
   pos n T -23;
+  pos n T_h -23;
   pos n Tcaron -23;
   pos n Tcedilla -23;
   pos n v -11;
   pos nacute T -23;
+  pos nacute T_h -23;
   pos nacute Tcaron -23;
   pos nacute Tcedilla -23;
   pos nacute v -11;
   pos ncaron T -23;
+  pos ncaron T_h -23;
   pos ncaron Tcaron -23;
   pos ncaron Tcedilla -23;
   pos ncaron v -11;
   pos ntilde T -23;
+  pos ntilde T_h -23;
   pos ntilde Tcaron -23;
   pos ntilde Tcedilla -23;
   pos ntilde v -11;
   pos o T -40;
+  pos o T_h -40;
   pos o Tcaron -40;
   pos o Tcedilla -40;
   pos o v -16;
@@ -3061,6 +3102,7 @@ feature kern {
   pos o yacute -19;
   pos o ydieresis -19;
   pos oacute T -40;
+  pos oacute T_h -40;
   pos oacute Tcaron -40;
   pos oacute Tcedilla -40;
   pos oacute v -16;
@@ -3069,6 +3111,7 @@ feature kern {
   pos oacute yacute -19;
   pos oacute ydieresis -19;
   pos ocircumflex T -40;
+  pos ocircumflex T_h -40;
   pos ocircumflex Tcaron -40;
   pos ocircumflex Tcedilla -40;
   pos ocircumflex v -16;
@@ -3077,6 +3120,7 @@ feature kern {
   pos ocircumflex yacute -19;
   pos ocircumflex ydieresis -19;
   pos odieresis T -40;
+  pos odieresis T_h -40;
   pos odieresis Tcaron -40;
   pos odieresis Tcedilla -40;
   pos odieresis v -16;
@@ -3085,6 +3129,7 @@ feature kern {
   pos odieresis yacute -19;
   pos odieresis ydieresis -19;
   pos ograve T -40;
+  pos ograve T_h -40;
   pos ograve Tcaron -40;
   pos ograve Tcedilla -40;
   pos ograve v -16;
@@ -3093,6 +3138,7 @@ feature kern {
   pos ograve yacute -19;
   pos ograve ydieresis -19;
   pos ohungarumlaut T -40;
+  pos ohungarumlaut T_h -40;
   pos ohungarumlaut Tcaron -40;
   pos ohungarumlaut Tcedilla -40;
   pos ohungarumlaut v -16;
@@ -3101,6 +3147,7 @@ feature kern {
   pos ohungarumlaut yacute -19;
   pos ohungarumlaut ydieresis -19;
   pos otilde T -40;
+  pos otilde T_h -40;
   pos otilde Tcaron -40;
   pos otilde Tcedilla -40;
   pos otilde v -16;
@@ -3349,6 +3396,7 @@ feature mark {
   pos base f <anchor 224 809> mark @Above <anchor 224 -45> mark @Below;
   pos base g <anchor 275 573> mark @Above <anchor 275 -283> mark @Below;
   pos base h <anchor 312 798> mark @Above <anchor 312 -47> mark @Below;
+  pos base T_h <anchor 1020 798> mark @Above <anchor 1020 -47> mark @Below;
   pos base i <anchor 157 795> mark @Above <anchor 157 -45> mark @Below;
   pos base j <anchor 110 798> mark @Above <anchor 110 -283> mark @Below;
   pos base k <anchor 309 799> mark @Above <anchor 309 -46> mark @Below;

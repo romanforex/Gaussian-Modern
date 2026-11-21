@@ -140,6 +140,8 @@
     <string>S_cedilla.glif</string>
     <key>T</key>
     <string>T_.glif</string>
+    <key>T_h</key>
+    <string>T__h.glif</string>
     <key>Tcaron</key>
     <string>T_caron.glif</string>
     <key>Tcedilla</key>

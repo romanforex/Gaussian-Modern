@@ -9,7 +9,7 @@ from fontTools.t1Lib import T1Font
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'source'))
-from validate import check_h_stem
+from validate import check_h_stem, check_head_serifs
 
 T1 = ROOT / 'fonts' / 'type1'
 TEXMF = ROOT / 'texmf'
@@ -35,6 +35,8 @@ for st in STYLES:
     hmtx = otf['hmtx']
     if st == 'Semibold':
         check_h_stem(T1Font(str(T1 / f'{ps}.pfb')).getGlyphSet(), 'h')
+    if st in ('Regular', 'Semibold'):
+        check_head_serifs(T1Font(str(T1 / f'{ps}.pfb')).getGlyphSet())
 
     segs = list(pfb_segments((T1 / f'{ps}.pfb').read_bytes()))
     head = segs[0][1].decode('latin-1')

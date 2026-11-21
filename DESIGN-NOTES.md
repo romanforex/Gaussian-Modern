@@ -12,7 +12,7 @@ The family keeps a generous lowercase and open interior spaces, while reducing s
 | Serifs and terminal character | More of the compact Gauss-modelled treatment, particularly in `l`, `t`, and `Q` |
 | Text italic styles | True italic forms with a slightly reduced slant, normalized to the shared proportions |
 | Supporting Latin repertoire | Drawn outlines, recomposed with the upright bases where applicable |
-| Upright text ligatures | Assembled from the base letters to preserve their geometry and spacing |
+| Upright text ligatures | Assembled from the base letters to preserve their geometry and spacing; in Th the T's crossbar runs on into the h's ascender |
 | Mathematics | Drawn math outlines mapped to Unicode and integrated with the text letters, metrics, and OpenType MATH layout data |
 
 The upright core contains 52 basic Latin letters and 10 digits. The Gauss-modelled share of each upright outline is 34% by default, 43% for `a` and `g`, 64% for `l` and `t`, and 65% for `Q`. These are construction parameters, not measures of perceptual effect or research-derived optimal values.
@@ -29,6 +29,8 @@ The JSON and UFO masters contain the resulting curves. OTF uses cubic outlines. 
 - **E** and **F** have slim, curved front serifs on their right-facing arms, with a compact middle fin; their rear serifs and the F foot are plain.
 - **l** in the regular weight has a slightly heavier stem (about 87 units) than a plain fit would give, but stays lighter than the h/i stems (about 96–98 units) to balance its long vertical.
 - **L** in the semibold has a 55-unit lower arm.
+- **Lowercase head serifs** in the upright Regular and Semibold share two constructions: a flat top, a vertical tip face, a short flat underside and a two-part bracket landing vertically on the stem. The x-height form is the dotless i's (29.4 units deep in Regular, 43 in Semibold) and is used by i, j, m, n, p, r, u and µ; the ascender form is b's and đ's (22.1 and 32.8 units) and is used by b, d, h, k and đ. Each letter keeps its own projection, the stem corner beside the serif is square, and above a shoulder the inner stem edge is straight.
+- **Th** ligature: in the upright Regular and Semibold, T followed by h joins into one glyph by default. The T's crossbar runs on to the h, replacing the T's right beak and the h's head serif, and the h keeps its full ascender above the bar.
 
 ## Shared proportions
 

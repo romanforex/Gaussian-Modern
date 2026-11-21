@@ -8,17 +8,17 @@
   },
   {
     "file": "fonts/otf/GaussianModern-Regular.otf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "d67e67bf703078aecb481fbfa8320b02c803298eac17a040919576a2b0d03568"
+    "sha256": "5621d8bee6a3b1a45e3b6faf0ac3fd5eb057b6efe9b61faa429f6e86479a89f9"
   },
   {
     "file": "fonts/otf/GaussianModern-Semibold.otf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "c11edf2fdeb3f27ed40dc08e227e87e8873802f0e268b8b8c5d69beb74d3dca3"
+    "sha256": "a859099d2c58d7da87740513e4cd3be257e6f7442b1c78153a6201a30bec14f7"
   },
   {
     "file": "fonts/otf/GaussianModern-SemiboldItalic.otf",
@@ -32,7 +32,7 @@
     "glyphs": 3723,
     "unicode_mappings": 2078,
     "math": true,
-    "sha256": "1a6409ee353c18850e2e10cac71654580211ede85b62d8dafb08104d62e18659"
+    "sha256": "46be0422487cf3111036d80658fef7a353b3188817f90c479ac6c09d584e5721"
   },
   {
     "file": "fonts/ttf/GaussianModern-Italic.ttf",
@@ -43,17 +43,17 @@
   },
   {
     "file": "fonts/ttf/GaussianModern-Regular.ttf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "9bb2692494f9766c3ede8a5120ecaa65577f5731607105d5a750226fcd858360"
+    "sha256": "dca52bef085a0884030d20087c1babe68e6c247fcea6724688f96df7a19100b7"
   },
   {
     "file": "fonts/ttf/GaussianModern-Semibold.ttf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "db7672fa135a5f4d68d24154412abe9b5daf7ffdb133e5ebbb38cf044a2731a4"
+    "sha256": "d19eb8b842700d7f6b413b2ceb028d1f50ba9fd5d0189372d912c68ef5e45393"
   },
   {
     "file": "fonts/ttf/GaussianModern-SemiboldItalic.ttf",
@@ -67,6 +67,6 @@
     "glyphs": 3723,
     "unicode_mappings": 2078,
     "math": true,
-    "sha256": "f45b502bab6d10565600ca2ac33d9f86f1ce52a277283e68b219c79dd71607d7"
+    "sha256": "f4da16250a09982e175a2990885e82ddbc2fc9dc91d23ab5c70e9b1f67f7da97"
   }
 ]

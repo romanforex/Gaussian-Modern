@@ -22,6 +22,44 @@ def check_h_stem(glyphs,name,scale=1):
         if points:current=points[-1]
     raise AssertionError((name,'bold h ascender is not straight'))
 
+# Upright lowercase whose stems carry the shared head serif, with its count.
+HEAD_SERIFS={'r':1,'n':1,'m':1,'u':2,'p':1,'j':1,'h':1,'k':1,'d':1}
+
+def check_head_serifs(glyphs,names=HEAD_SERIFS):
+    """Each head serif has a level top meeting a vertical tip face: a corner
+    with a straight edge running right (the top) and one running down (the
+    tip). The humped, hooked and rounded tips this replaced have neither."""
+    for name,count in names.items():
+        pen=RecordingPen();glyphs[name].draw(pen)
+        found=0;start=None;segments=[]
+        for operation,points in pen.value:
+            if operation=='moveTo':start=points[0];segments=[]
+            elif operation in ('lineTo','curveTo','qCurveTo'):segments.append((operation,points[-1]))
+            elif operation in ('closePath','endPath'):
+                if segments[-1][1]!=start:segments.append(('lineTo',start))
+                ends=[p for _,p in segments]
+                for k,(kind,corner) in enumerate(segments):
+                    following=segments[(k+1)%len(segments)]
+                    if kind!='lineTo' or following[0]!='lineTo':continue
+                    a,b=ends[k-1],following[1]
+                    for top,tip in ((a,b),(b,a)):
+                        if (abs(top[1]-corner[1])<=0.6 and top[0]-corner[0]>=60
+                                and abs(tip[0]-corner[0])<=0.6 and 18<=corner[1]-tip[1]<=50):
+                            found+=1
+        assert found==count,(name,'head serifs',found,'expected',count)
+
+def check_th_ligature(font):
+    """T h forms the T_h ligature in the default ligature feature."""
+    gsub=font['GSUB'].table
+    liga={i for r in gsub.FeatureList.FeatureRecord if r.FeatureTag=='liga'
+          for i in r.Feature.LookupListIndex}
+    for i in liga:
+        for sub in gsub.LookupList.Lookup[i].SubTable:
+            sub=getattr(sub,'ExtSubTable',sub)
+            for lig in getattr(sub,'ligatures',{}).get('T',[]):
+                if lig.Component==['h'] and lig.LigGlyph=='T_h':return
+    raise AssertionError('T h does not form T_h in liga')
+
 def validate():
     records=[]
     for path in sorted([*(ROOT/'fonts').glob('otf/*'), *(ROOT/'fonts').glob('ttf/*')]):
@@ -37,9 +75,13 @@ def validate():
         assert all(c in cmap for c in range(32,127)),path.name
         math='Math' in path.name
         if path.stem=='GaussianModern-Semibold':check_h_stem(glyphs,'h')
+        if path.stem in ('GaussianModern-Regular','GaussianModern-Semibold'):
+            check_head_serifs(glyphs);check_th_ligature(f)
         if math:
             for name,scale in [('mb.h',1),('mb.h.ssty1',1.04),('mb.h.ssty2',1.075)]:
                 check_h_stem(glyphs,name,scale)
+            for prefix in ('','mb.'):
+                check_head_serifs(glyphs,{prefix+k:v for k,v in HEAD_SERIFS.items()})
             targets=json.loads((ROOT/'source/native-unicode-targets.json').read_text())
             assert all(row['codepoint'] in cmap for row in targets),path.name
             mono=list(range(0x1D670,0x1D6A4))+list(range(0x1D7F6,0x1D800))
