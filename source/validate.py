@@ -3,6 +3,7 @@ import json,hashlib,unicodedata
 from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import RecordingPen
+from alignment import check_alignment
 
 ROOT=Path(__file__).resolve().parent.parent
 COMMON='…∣⋮⋯⋱⏞⏟⟸⟹≠≤≥≈≡∈∉∋∌∅∀∃∄∇∂∞↦→←↔⇒⇔⊂⊃⊆⊇∧∨¬∑∏∫∮√∝×÷±∓∴∵∶'
@@ -22,13 +23,13 @@ def check_h_stem(glyphs,name,scale=1):
         if points:current=points[-1]
     raise AssertionError((name,'bold h ascender is not straight'))
 
-# Upright lowercase whose stems carry the shared head serif, with its count.
+# Check the shared stem heads. The arm of k and the wedge on i turn through curves.
 HEAD_SERIFS={'r':1,'n':1,'m':1,'u':2,'p':1,'j':1,'h':1,'k':1,'d':1}
 
 def check_head_serifs(glyphs,names=HEAD_SERIFS):
     """Each head serif has a level top meeting a vertical tip face: a corner
     with a straight edge running right (the top) and one running down (the
-    tip). The humped, hooked and rounded tips this replaced have neither."""
+    tip). The dotted Regular i and the k arm have separate curve tests."""
     for name,count in names.items():
         pen=RecordingPen();glyphs[name].draw(pen)
         found=0;start=None;segments=[]
@@ -74,6 +75,7 @@ def validate():
         assert set(empty)<=allowed_empty,(path.name,empty)
         assert all(c in cmap for c in range(32,127)),path.name
         math='Math' in path.name
+        check_alignment(glyphs, 'Math' if math else path.stem.split('-')[-1])
         if path.stem=='GaussianModern-Semibold':check_h_stem(glyphs,'h')
         if path.stem in ('GaussianModern-Regular','GaussianModern-Semibold'):
             check_head_serifs(glyphs);check_th_ligature(f)

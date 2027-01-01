@@ -17,9 +17,8 @@
       <point x="607.5" y="620.136"/>
       <point x="569.592" y="653.184" type="curve" smooth="yes"/>
       <point x="531.684" y="687.204"/>
-      <point x="482.11199999999997" y="703.728"/>
-      <point x="419.904" y="703.728" type="curve"/>
-      <point x="364.5" y="702.756" type="line"/>
+      <point x="482.11199999999997" y="702.756"/>
+      <point x="419.904" y="702.756" type="curve" smooth="yes"/>
       <point x="110.80799999999999" y="702.756" type="line"/>
     </contour>
     <contour>

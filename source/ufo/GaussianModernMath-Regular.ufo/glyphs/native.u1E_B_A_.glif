@@ -26,8 +26,8 @@
       <point x="475.3036" y="429.8402" type="line"/>
       <point x="441.3036" y="429.8402" type="line"/>
       <point x="441.3036" y="383.8402"/>
-      <point x="419.2608" y="383.8402"/>
-      <point x="367.8275" y="383.8402" type="curve"/>
+      <point x="419.2608" y="383.364"/>
+      <point x="367.8275" y="383.364" type="curve" smooth="yes"/>
       <point x="232.9908" y="383.364" type="line"/>
       <point x="232.9908" y="670.1816" type="line"/>
       <point x="393.7005" y="670.1816" type="line" smooth="yes"/>

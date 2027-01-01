@@ -53,7 +53,7 @@ C 64 ; WX 847 ; N at ; B 43 -21 804 723 ;
 C 65 ; WX 725 ; N A ; B 13 0 708 718 ;
 C 66 ; WX 632 ; N B ; B 35 0 572 710 ;
 C 67 ; WX 697 ; N C ; B 53 -21 637 723 ;
-C 68 ; WX 751 ; N D ; B 34 0 694 712 ;
+C 68 ; WX 751 ; N D ; B 34 0 694 710 ;
 C 69 ; WX 596 ; N E ; B 36 0 567 710 ;
 C 70 ; WX 571 ; N F ; B 34 0 532 710 ;
 C 71 ; WX 739 ; N G ; B 54 -21 720 723 ;
@@ -65,9 +65,9 @@ C 76 ; WX 571 ; N L ; B 34 0 540 710 ;
 C 77 ; WX 856 ; N M ; B 38 0 818 710 ;
 C 78 ; WX 730 ; N N ; B 34 -11 689 710 ;
 C 79 ; WX 770 ; N O ; B 55 -21 713 723 ;
-C 80 ; WX 599 ; N P ; B 34 0 561 712 ;
+C 80 ; WX 599 ; N P ; B 34 0 561 710 ;
 C 81 ; WX 784 ; N Q ; B 58 -103 802 723 ;
-C 82 ; WX 686 ; N R ; B 38 0 680 712 ;
+C 82 ; WX 686 ; N R ; B 38 0 680 710 ;
 C 83 ; WX 527 ; N S ; B 44 -21 474 723 ;
 C 84 ; WX 677 ; N T ; B 28 0 646 710 ; L h T_h ;
 C 85 ; WX 709 ; N U ; B 25 -21 680 710 ;
@@ -85,21 +85,21 @@ C 96 ; WX 257 ; N quoteleft ; B 70 480 187 745 ;
 C 97 ; WX 514 ; N a ; B 41 -14 499 527 ;
 C 98 ; WX 587 ; N b ; B 12 -14 536 745 ;
 C 99 ; WX 484 ; N c ; B 44 -9 437 525 ;
-C 100 ; WX 606 ; N d ; B 48 -10 574 745 ;
+C 100 ; WX 606 ; N d ; B 48 -10 573 745 ;
 C 101 ; WX 500 ; N e ; B 42 -11 453 527 ;
 C 102 ; WX 365 ; N f ; B 41 0 393 751 ; L l fl ; L i fi ; L f ff ;
 C 103 ; WX 538 ; N g ; B 33 -238 504 518 ;
-C 104 ; WX 601 ; N h ; B 34 -2 582 745 ;
-C 105 ; WX 298 ; N i ; B 32 -3 268 723 ;
+C 104 ; WX 601 ; N h ; B 33 0 581 745 ;
+C 105 ; WX 298 ; N i ; B 31 0 268 723 ;
 C 106 ; WX 318 ; N j ; B -40 -239 224 725 ;
-C 107 ; WX 570 ; N k ; B 32 0 560 745 ;
+C 107 ; WX 570 ; N k ; B 31 0 560 745 ;
 C 108 ; WX 300 ; N l ; B 47 0 256 745 ;
-C 109 ; WX 896 ; N m ; B 34 -1 876 525 ;
-C 110 ; WX 601 ; N n ; B 33 -2 582 525 ;
+C 109 ; WX 896 ; N m ; B 33 0 876 525 ;
+C 110 ; WX 601 ; N n ; B 33 0 582 525 ;
 C 111 ; WX 563 ; N o ; B 42 -11 516 525 ;
-C 112 ; WX 606 ; N p ; B 32 -228 556 524 ;
+C 112 ; WX 606 ; N p ; B 31 -228 556 524 ;
 C 113 ; WX 582 ; N q ; B 48 -228 567 525 ;
-C 114 ; WX 425 ; N r ; B 33 -2 392 521 ;
+C 114 ; WX 425 ; N r ; B 33 0 392 521 ;
 C 115 ; WX 453 ; N s ; B 41 -9 405 525 ;
 C 116 ; WX 393 ; N t ; B 29 -14 338 637 ;
 C 117 ; WX 601 ; N u ; B 23 -10 569 515 ;
@@ -125,13 +125,13 @@ C 170 ; WX 444 ; N quotedblleft ; B 70 480 374 745 ;
 C 171 ; WX 514 ; N guillemotleft ; B 47 53 456 463 ;
 C 172 ; WX 329 ; N guilsinglleft ; B 47 53 271 463 ;
 C 173 ; WX 329 ; N guilsinglright ; B 58 53 282 463 ;
-C 174 ; WX 643 ; N fi ; B 41 -3 613 751 ;
+C 174 ; WX 643 ; N fi ; B 41 0 613 751 ;
 C 175 ; WX 645 ; N fl ; B 41 0 602 751 ;
 C 177 ; WX 485 ; N endash ; B 47 258 439 316 ;
 C 178 ; WX 590 ; N dagger ; B 90 -165 500 710 ;
 C 179 ; WX 590 ; N daggerdbl ; B 90 -165 500 710 ;
 C 180 ; WX 257 ; N periodcentered ; B 70 199 187 316 ;
-C 182 ; WX 590 ; N paragraph ; B 41 -165 450 712 ;
+C 182 ; WX 590 ; N paragraph ; B 41 -165 450 710 ;
 C 183 ; WX 590 ; N bullet ; B 225 208 365 348 ;
 C 184 ; WX 257 ; N quotesinglbase ; B 70 -179 187 117 ;
 C 185 ; WX 444 ; N quotedblbase ; B 70 -179 374 117 ;
@@ -155,7 +155,7 @@ C 207 ; WX 584 ; N caron ; B 135 612 450 745 ;
 C 208 ; WX 970 ; N emdash ; B 53 258 917 305 ;
 C 225 ; WX 891 ; N AE ; B -1 0 866 710 ;
 C 227 ; WX 415 ; N ordfeminine ; B 32 339 406 723 ;
-C 232 ; WX 540 ; N Lslash ; B 20 0 523 710 ;
+C 232 ; WX 540 ; N Lslash ; B 17 0 523 710 ;
 C 233 ; WX 754 ; N Oslash ; B 50 -21 704 723 ;
 C 234 ; WX 983 ; N OE ; B 50 -21 960 723 ;
 C 235 ; WX 415 ; N ordmasculine ; B 32 340 383 723 ;
@@ -183,11 +183,11 @@ C -1 ; WX 596 ; N Ecircumflex ; B 36 0 567 902 ;
 C -1 ; WX 596 ; N Edieresis ; B 36 0 567 842 ;
 C -1 ; WX 596 ; N Egrave ; B 36 0 567 902 ;
 C -1 ; WX 596 ; N Eogonek ; B 36 -165 567 710 ;
-C -1 ; WX 745 ; N Eth ; B 9 0 693 712 ;
+C -1 ; WX 745 ; N Eth ; B 9 0 693 710 ;
 C -1 ; WX 590 ; N Euro ; B -6 -21 534 723 ;
 C -1 ; WX 739 ; N Gbreve ; B 54 -21 720 902 ;
-C -1 ; WX 527 ; N Germandbls ; B 44 -21 974 723 ;
-C -1 ; WX 326 ; N IJ ; B 32 -165 670 710 ;
+C -1 ; WX 1027 ; N Germandbls ; B 44 -21 974 723 ;
+C -1 ; WX 707 ; N IJ ; B 32 -165 670 710 ;
 C -1 ; WX 326 ; N Iacute ; B 32 0 292 902 ;
 C -1 ; WX 326 ; N Icircumflex ; B 4 0 319 902 ;
 C -1 ; WX 326 ; N Idieresis ; B 27 0 296 842 ;
@@ -210,7 +210,7 @@ C -1 ; WX 686 ; N Rcaron ; B 38 0 680 902 ;
 C -1 ; WX 527 ; N Sacute ; B 44 -21 474 902 ;
 C -1 ; WX 527 ; N Scaron ; B 44 -21 474 902 ;
 C -1 ; WX 527 ; N Scedilla ; B 44 -220 474 723 ;
-C -1 ; WX 1277 ; N T_h ; B 28 -2 1258 745 ;
+C -1 ; WX 1277 ; N T_h ; B 28 0 1258 745 ;
 C -1 ; WX 677 ; N Tcaron ; B 28 0 646 902 ;
 C -1 ; WX 677 ; N Tcedilla ; B 28 -220 646 710 ;
 C -1 ; WX 556 ; N Thorn ; B 20 0 538 710 ;
@@ -235,7 +235,7 @@ C -1 ; WX 514 ; N aring ; B 41 -14 499 757 ;
 C -1 ; WX 456 ; N asteriskcentered ; B 42 104 414 458 ;
 C -1 ; WX 514 ; N atilde ; B 41 -14 499 723 ;
 C -1 ; WX 337 ; N bardbl ; B 85 -165 252 745 ;
-C -1 ; WX 593 ; N blank ; B -12 -14 540 745 ;
+C -1 ; WX 593 ; N blank ; B 112 -137 481 194 ;
 C -1 ; WX 233 ; N brokenbar ; B 85 -165 149 745 ;
 C -1 ; WX 484 ; N cacute ; B 44 -9 437 745 ;
 C -1 ; WX 484 ; N ccaron ; B 44 -9 437 745 ;
@@ -255,14 +255,14 @@ C -1 ; WX 500 ; N egrave ; B 42 -11 453 745 ;
 C -1 ; WX 500 ; N eogonek ; B 42 -165 453 527 ;
 C -1 ; WX 578 ; N eth ; B 47 -14 533 748 ;
 C -1 ; WX 710 ; N ff ; B 41 0 738 751 ; L i ffi ; L l ffl ;
-C -1 ; WX 988 ; N ffi ; B 41 -3 958 751 ;
+C -1 ; WX 988 ; N ffi ; B 41 0 958 751 ;
 C -1 ; WX 991 ; N ffl ; B 41 0 947 751 ;
 C -1 ; WX 538 ; N gbreve ; B 33 -238 504 745 ;
 C -1 ; WX 298 ; N iacute ; B 18 0 287 745 ;
 C -1 ; WX 298 ; N icircumflex ; B -18 0 298 745 ;
 C -1 ; WX 298 ; N idieresis ; B 6 0 287 698 ;
 C -1 ; WX 298 ; N igrave ; B 16 0 287 745 ;
-C -1 ; WX 298 ; N ij ; B 32 -234 515 723 ;
+C -1 ; WX 609 ; N ij ; B 31 -234 515 723 ;
 C -1 ; WX 466 ; N interrobang ; B 42 0 421 723 ;
 C -1 ; WX 466 ; N interrobangdown ; B 45 -364 424 403 ;
 C -1 ; WX 300 ; N lacute ; B 46 0 256 941 ;
@@ -271,9 +271,9 @@ C -1 ; WX 590 ; N logicalnot ; B 38 164 552 389 ;
 C -1 ; WX 590 ; N minus ; B 38 255 552 307 ;
 C -1 ; WX 608 ; N mu ; B 0 -165 596 515 ;
 C -1 ; WX 590 ; N multiply ; B 38 23 552 539 ;
-C -1 ; WX 601 ; N nacute ; B 33 -2 582 745 ;
-C -1 ; WX 601 ; N ncaron ; B 33 -2 582 745 ;
-C -1 ; WX 601 ; N ntilde ; B 33 -2 582 723 ;
+C -1 ; WX 601 ; N nacute ; B 33 0 582 745 ;
+C -1 ; WX 601 ; N ncaron ; B 33 0 582 745 ;
+C -1 ; WX 601 ; N ntilde ; B 33 0 582 723 ;
 C -1 ; WX 563 ; N oacute ; B 42 -11 516 745 ;
 C -1 ; WX 563 ; N ocircumflex ; B 42 -11 516 745 ;
 C -1 ; WX 563 ; N odieresis ; B 42 -11 516 698 ;
@@ -287,8 +287,8 @@ C -1 ; WX 339 ; N perthousandzero ; B 10 0 308 351 ;
 C -1 ; WX 590 ; N plusminus ; B 38 0 552 564 ;
 C -1 ; WX 233 ; N quotestraightbase ; B 58 -179 175 105 ;
 C -1 ; WX 374 ; N quotestraightdblbase ; B 58 -179 315 82 ;
-C -1 ; WX 425 ; N racute ; B 33 -2 392 745 ;
-C -1 ; WX 425 ; N rcaron ; B 33 -2 392 745 ;
+C -1 ; WX 425 ; N racute ; B 33 0 392 745 ;
+C -1 ; WX 425 ; N rcaron ; B 33 0 392 745 ;
 C -1 ; WX 590 ; N registered ; B 82 298 503 723 ;
 C -1 ; WX 453 ; N sacute ; B 41 -9 405 745 ;
 C -1 ; WX 453 ; N scaron ; B 41 -9 405 745 ;
@@ -330,7 +330,7 @@ C -1 ; WX 518 ; N zcaron ; B 38 0 461 745 ;
 C -1 ; WX 518 ; N zdotaccent ; B 38 0 461 710 ;
 EndCharMetrics
 StartKernData
-StartKernPairs 3526
+StartKernPairs 3727
 KPX hyphen Ydieresis -75
 KPX hyphen Yacute -75
 KPX hyphen Y -75
@@ -806,6 +806,8 @@ KPX P Acircumflex -106
 KPX P Abreve -106
 KPX P Aacute -106
 KPX P A -106
+KPX Q j 64
+KPX Q dotlessj 95
 KPX Q Ydieresis -20
 KPX Q Yacute -20
 KPX Q Y -20
@@ -1456,6 +1458,7 @@ KPX e yacute -12
 KPX e y -12
 KPX e v -12
 KPX e V -50
+KPX f thorn 29
 KPX f quoteright 25
 KPX f quotedblright 16
 KPX f q -14
@@ -1472,6 +1475,8 @@ KPX f lcaron 23
 KPX f lacute 25
 KPX f l 25
 KPX f k 9
+KPX f idieresis 41
+KPX f icircumflex 52
 KPX f hyphen -14
 KPX f h 9
 KPX f exclam 19
@@ -1513,6 +1518,7 @@ KPX f Udieresis 19
 KPX f Ucircumflex 19
 KPX f Uacute 19
 KPX f U 19
+KPX f Thorn 26
 KPX f Tcedilla 7
 KPX f Tcaron 7
 KPX f T_h 7
@@ -1540,6 +1546,7 @@ KPX f IJ 5
 KPX f I 7
 KPX f H 7
 KPX f F 7
+KPX f Eth 25
 KPX f Eogonek 7
 KPX f Egrave 7
 KPX f Edieresis 7
@@ -1557,6 +1564,7 @@ KPX g ecircumflex -11
 KPX g ecaron -11
 KPX g eacute -11
 KPX g e -11
+KPX g dotlessj 29
 KPX k otilde -14
 KPX k ohungarumlaut -14
 KPX k ograve -14
@@ -1590,6 +1598,8 @@ KPX o T -38
 KPX p ydieresis -12
 KPX p yacute -12
 KPX p y -12
+KPX q j 40
+KPX q dotlessj 62
 KPX r ydieresis 17
 KPX r yacute 17
 KPX r y 17
@@ -2280,6 +2290,8 @@ KPX Aring Ccedilla -52
 KPX Aring Ccaron -53
 KPX Aring Cacute -53
 KPX Aring C -53
+KPX Aring Aring 22
+KPX Aring AE 22
 KPX Atilde ydieresis -66
 KPX Atilde yacute -66
 KPX Atilde y -66
@@ -2570,10 +2582,20 @@ KPX Germandbls Acircumflex -20
 KPX Germandbls Abreve -20
 KPX Germandbls Aacute -20
 KPX Germandbls A -20
-KPX IJ Tcedilla 322
-KPX IJ Tcaron 322
-KPX IJ T_h 322
-KPX IJ T 322
+KPX IJ period -12
+KPX IJ Tcedilla -13
+KPX IJ Tcaron -13
+KPX IJ T_h -13
+KPX IJ T -13
+KPX IJ Atilde -30
+KPX IJ Aring -30
+KPX IJ Aogonek -30
+KPX IJ Agrave -30
+KPX IJ Adieresis -30
+KPX IJ Acircumflex -30
+KPX IJ Abreve -30
+KPX IJ Aacute -30
+KPX IJ A -30
 KPX Iacute Tcedilla -12
 KPX Iacute Tcaron -12
 KPX Iacute T_h -12
@@ -3668,6 +3690,55 @@ KPX agrave quoteright -14
 KPX aogonek quoteright -14
 KPX aring quoteright -14
 KPX atilde quoteright -14
+KPX dcaron thorn 35
+KPX dcaron lslash 35
+KPX dcaron k 20
+KPX dcaron igrave 37
+KPX dcaron idieresis 47
+KPX dcaron icircumflex 70
+KPX dcaron h 21
+KPX dcaron b 41
+KPX dcaron Ydieresis 49
+KPX dcaron Yacute 49
+KPX dcaron Y 49
+KPX dcaron X 29
+KPX dcaron W 45
+KPX dcaron V 41
+KPX dcaron Uring 28
+KPX dcaron Uhungarumlaut 28
+KPX dcaron Ugrave 28
+KPX dcaron Udieresis 28
+KPX dcaron Ucircumflex 28
+KPX dcaron Uacute 28
+KPX dcaron U 28
+KPX dcaron Thorn 33
+KPX dcaron Tcedilla 25
+KPX dcaron Tcaron 25
+KPX dcaron T_h 25
+KPX dcaron T 25
+KPX dcaron P 21
+KPX dcaron Ntilde 21
+KPX dcaron Ncaron 21
+KPX dcaron Nacute 21
+KPX dcaron N 21
+KPX dcaron Lslash 33
+KPX dcaron Lcaron 21
+KPX dcaron Lacute 21
+KPX dcaron L 21
+KPX dcaron K 22
+KPX dcaron Igrave 21
+KPX dcaron Idotaccent 21
+KPX dcaron Idieresis 22
+KPX dcaron Icircumflex 45
+KPX dcaron Iacute 21
+KPX dcaron IJ 21
+KPX dcaron I 21
+KPX dcaron H 21
+KPX dcaron F 21
+KPX dcaron Eth 32
+KPX dcaron Dcaron 22
+KPX dcaron D 22
+KPX dcaron B 20
 KPX eacute ydieresis -12
 KPX eacute yacute -12
 KPX eacute y -12
@@ -3698,6 +3769,27 @@ KPX eogonek yacute -12
 KPX eogonek y -12
 KPX eogonek v -12
 KPX eogonek V -50
+KPX ff thorn 29
+KPX ff lslash 23
+KPX ff idieresis 41
+KPX ff icircumflex 52
+KPX ff b 29
+KPX ff Ydieresis 43
+KPX ff Yacute 43
+KPX ff Y 43
+KPX ff X 23
+KPX ff W 39
+KPX ff V 35
+KPX ff Uring 22
+KPX ff Uhungarumlaut 22
+KPX ff Ugrave 22
+KPX ff Udieresis 22
+KPX ff Ucircumflex 22
+KPX ff Uacute 22
+KPX ff U 22
+KPX ff Thorn 27
+KPX ff Lslash 27
+KPX ff Eth 26
 KPX gbreve eogonek -11
 KPX gbreve egrave -11
 KPX gbreve edieresis -11
@@ -3705,6 +3797,68 @@ KPX gbreve ecircumflex -11
 KPX gbreve ecaron -11
 KPX gbreve eacute -11
 KPX gbreve e -11
+KPX gbreve dotlessj 29
+KPX icircumflex icircumflex 37
+KPX lcaron thorn 40
+KPX lcaron lslash 40
+KPX lcaron k 25
+KPX lcaron igrave 42
+KPX lcaron idieresis 52
+KPX lcaron icircumflex 75
+KPX lcaron h 23
+KPX lcaron b 46
+KPX lcaron Ydieresis 54
+KPX lcaron Yacute 54
+KPX lcaron Y 54
+KPX lcaron X 34
+KPX lcaron W 50
+KPX lcaron V 46
+KPX lcaron Uring 33
+KPX lcaron Uhungarumlaut 33
+KPX lcaron Ugrave 33
+KPX lcaron Udieresis 33
+KPX lcaron Ucircumflex 33
+KPX lcaron Uacute 33
+KPX lcaron U 33
+KPX lcaron Thorn 38
+KPX lcaron Tcedilla 30
+KPX lcaron Tcaron 30
+KPX lcaron T_h 30
+KPX lcaron T 30
+KPX lcaron Rcaron 20
+KPX lcaron Racute 20
+KPX lcaron R 20
+KPX lcaron P 24
+KPX lcaron Ntilde 24
+KPX lcaron Ncaron 24
+KPX lcaron Nacute 24
+KPX lcaron N 24
+KPX lcaron M 20
+KPX lcaron Lslash 38
+KPX lcaron Lcaron 24
+KPX lcaron Lacute 24
+KPX lcaron L 24
+KPX lcaron K 24
+KPX lcaron Igrave 26
+KPX lcaron Idotaccent 26
+KPX lcaron Idieresis 27
+KPX lcaron Icircumflex 50
+KPX lcaron Iacute 26
+KPX lcaron IJ 26
+KPX lcaron I 26
+KPX lcaron H 24
+KPX lcaron F 24
+KPX lcaron Eth 37
+KPX lcaron Eogonek 22
+KPX lcaron Egrave 22
+KPX lcaron Edieresis 22
+KPX lcaron Ecircumflex 22
+KPX lcaron Ecaron 22
+KPX lcaron Eacute 22
+KPX lcaron E 22
+KPX lcaron Dcaron 24
+KPX lcaron D 24
+KPX lcaron B 23
 KPX nacute Tcedilla -32
 KPX nacute Tcaron -32
 KPX nacute T_h -32
@@ -3803,6 +3957,47 @@ KPX rcaron quoteright 15
 KPX rcaron period -85
 KPX rcaron hyphen -33
 KPX rcaron comma -80
+KPX tcaron ydieresis 27
+KPX tcaron yacute 27
+KPX tcaron y 27
+KPX tcaron x 52
+KPX tcaron w 52
+KPX tcaron v 51
+KPX tcaron uring 37
+KPX tcaron uhungarumlaut 37
+KPX tcaron ugrave 37
+KPX tcaron udieresis 37
+KPX tcaron ucircumflex 37
+KPX tcaron uacute 37
+KPX tcaron u 37
+KPX tcaron thorn 42
+KPX tcaron tcedilla 31
+KPX tcaron tcaron 31
+KPX tcaron t 31
+KPX tcaron rcaron 27
+KPX tcaron racute 27
+KPX tcaron r 27
+KPX tcaron p 27
+KPX tcaron ordmasculine 28
+KPX tcaron ordfeminine 23
+KPX tcaron ntilde 25
+KPX tcaron ncaron 25
+KPX tcaron nacute 25
+KPX tcaron n 25
+KPX tcaron mu 60
+KPX tcaron m 25
+KPX tcaron ij 25
+KPX tcaron igrave 42
+KPX tcaron idieresis 54
+KPX tcaron icircumflex 78
+KPX tcaron iacute 42
+KPX tcaron i 25
+KPX tcaron fl 20
+KPX tcaron fi 20
+KPX tcaron ffl 20
+KPX tcaron ffi 20
+KPX tcaron ff 20
+KPX tcaron f 20
 KPX tcaron eogonek -10
 KPX tcaron egrave -10
 KPX tcaron edieresis -10
@@ -3810,6 +4005,12 @@ KPX tcaron ecircumflex -10
 KPX tcaron ecaron -10
 KPX tcaron eacute -10
 KPX tcaron e -10
+KPX tcaron dotlessj 22
+KPX tcaron dotlessi 42
+KPX tcaron Tcedilla 32
+KPX tcaron Tcaron 32
+KPX tcaron T_h 32
+KPX tcaron T 32
 KPX tcedilla eogonek -10
 KPX tcedilla egrave -10
 KPX tcedilla edieresis -10

@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+- Level the three feet of the upright m at zero, preserving the slight
+  swell of each tip and the original curves into the stems. Keep the
+  angled underside of the Regular i head and the soft ends of the k arms.
+  Align the p and q descenders at −228 in the uprights. Keep the italic
+  slant and the overshoots on bowls and shoulders.
+- Correct drifting head serifs and cap edges across the four text styles.
+- Carry the corrections into accented letters, ligatures, Greek, math
+  alphabets and script sizes. Correct the Semibold Italic đ crossbar and
+  the open box (U+2423), and level the small terminals in ³, ¾ and ⋑.
+- Restore the diagonal in Ł and ł without changing their widths. Give
+  upright Ĳ, ĳ and the unencoded SS alternate the right bearing of their
+  last letter, including the corresponding math forms. These are the only
+  advance changes. The text fonts also gain kerning adjustments for
+  touching letters, accents and descenders. Affected text may reflow.
+  Character maps, substitutions and MATH layout data are unchanged.
+  See the [serif and alignment proof](docs/serif-alignment-proof.pdf).
+
 - Correct the upright Regular and Semibold lowercase from the heading-size
   review (`rn`, `sees`, `Gauge`, `Equivariant`, `Path-dependent`, `The`):
   - **Head serifs** of r, n, m, u (both stems), p and j now use the dotless

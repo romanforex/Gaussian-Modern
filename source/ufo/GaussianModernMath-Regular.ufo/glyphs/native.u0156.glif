@@ -24,10 +24,8 @@
       <point x="550.0455" y="429.7043"/>
       <point x="550.0455" y="528.5995" type="curve" smooth="yes"/>
       <point x="550.0455" y="651.601"/>
-      <point x="477.1294" y="712.2385"/>
-      <point x="331.3068" y="712.2385" type="curve"/>
-      <point x="293.1749" y="711.5312" type="line"/>
-      <point x="207.3952" y="709.6565" type="line"/>
+      <point x="477.1294" y="709.6565"/>
+      <point x="331.3068" y="709.6565" type="curve" smooth="yes"/>
       <point x="37.7487" y="709.6565" type="line"/>
       <point x="37.7487" y="679.5578" type="line"/>
       <point x="46.7961" y="678.5676" type="line" smooth="yes"/>
