@@ -12,7 +12,7 @@ The family keeps a generous lowercase and open interior spaces, while reducing s
 | Serifs and terminal character | More of the compact Gauss-modelled treatment, particularly in `l`, `t`, and `Q` |
 | Text italic styles | True italic forms with a slightly reduced slant, normalized to the shared proportions |
 | Supporting Latin repertoire | Drawn outlines, recomposed with the upright bases where applicable |
-| Upright text ligatures | Assembled from the base letters to preserve their geometry and spacing |
+| Upright text ligatures | Assembled from the base letters to preserve their geometry and spacing; in Th the T's crossbar runs on into the h's ascender |
 | Mathematics | Drawn math outlines mapped to Unicode and integrated with the text letters, metrics, and OpenType MATH layout data |
 
 The upright core contains 52 basic Latin letters and 10 digits. The Gauss-modelled share of each upright outline is 34% by default, 43% for `a` and `g`, 64% for `l` and `t`, and 65% for `Q`. These are construction parameters, not measures of perceptual effect or research-derived optimal values.
@@ -23,12 +23,37 @@ The JSON and UFO masters contain the resulting curves. OTF uses cubic outlines. 
 
 ## Deliberate design decisions
 
-- **A** has its own distinctive construction, shared by its accented forms.
+- **Serif feet** have a short, level contact with the baseline and a
+  rounded turn at each end. In the upright m, the three feet have slightly
+  different widths and profiles. These differences give the letters the
+  character of ink pressed into paper. Only the bottom 50 of 1,000 units
+  changed in either m. Keep the shoulders and stem spacing intact.
+- **A** keeps its curved counter, original left and right projections and
+  rounded foot tips. The Regular apex has a short flat. The Semibold
+  apex retains its soft dome above the 710-unit cap line.
+- **Alignment** uses the flat parts of each outline. Upright p and q
+  share a descender line at −228, while the italic cuts use −220. The
+  x-height is 515 in Regular and Italic and 521 in the two Semibold cuts.
+  Most ascenders reach 745, with a shorter 730-unit upright Semibold l.
+  Rounded bowls, shoulders, accents and slanted terminals have their own
+  extrema and should keep them.
+- **Ł and ł** have one continuous contour. Their diagonal strokes meet
+  each edge of the stem, with the tips following the slope of the stem.
+  They retain the previous cap, ascender and baseline levels.
+- **Ĳ and ĳ** in upright text share the right side bearing of J and j
+  respectively. The unencoded SS form uses the bearing of S. The widths
+  of the italic forms already account for both letters.
 - **Q** has a clean bowl and a shallow curved tail ending in a rounded cap.
 - **J** joins its vertical and lower-left curve tangentially.
 - **E** and **F** have slim, curved front serifs on their right-facing arms, with a compact middle fin; their rear serifs and the F foot are plain.
 - **l** in the regular weight has a slightly heavier stem (about 87 units) than a plain fit would give, but stays lighter than the h/i stems (about 96–98 units) to balance its long vertical.
 - **L** in the semibold has a 55-unit lower arm.
+- **Lowercase head serifs** in the upright j, m, n, p, r, u and µ
+  follow the dotless i, with a level top and a bracket turning into the
+  stem. The ascender form is shared by b, d, h, k and đ. The dotted
+  Regular i keeps the angled underside and rounded tip of its original
+  wedge. The upper arm of k also has rounded ends in both upright cuts.
+- **Th** ligature: in the upright Regular and Semibold, T followed by h joins into one glyph by default. The T's crossbar runs on to the h, replacing the T's right beak and the h's head serif, and the h keeps its full ascender above the bar.
 
 ## Shared proportions
 

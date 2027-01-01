@@ -13,10 +13,8 @@
       <point x="761.076" y="325.62"/>
       <point x="761.076" y="457.812" type="curve" smooth="yes"/>
       <point x="761.076" y="622.0799999999999"/>
-      <point x="670.68" y="704.6999999999999"/>
-      <point x="490.86" y="704.6999999999999" type="curve"/>
-      <point x="472.392" y="703.728" type="line"/>
-      <point x="363.52799999999996" y="702.756" type="line"/>
+      <point x="670.68" y="702.756"/>
+      <point x="490.86" y="702.756" type="curve" smooth="yes"/>
       <point x="145.79999999999998" y="702.756" type="line"/>
       <point x="139.968" y="673.596" type="line"/>
       <point x="148.716" y="672.624" type="line"/>

@@ -32,8 +32,9 @@ screens this does not matter.
 
 - **Kerning** is on by default in LibreOffice, Pages and most design applications. In Word, turn
   it on under *Font › Advanced › Kerning for fonts*.
-- **Ligatures** (ff, fi, fl, ffi, ffl) appear automatically in LibreOffice and Pages. In Word,
-  choose *Font › Advanced › Ligatures › Standard Only*.
+- **Ligatures** (ff, fi, fl, ffi, ffl, and Th in the upright Regular and Semibold) appear
+  automatically in LibreOffice and Pages. In Word, choose *Font › Advanced › Ligatures ›
+  Standard Only*.
 - **Figures** are lining and all the same width, so columns of numbers line up.
 - **Equations:** Gaussian Modern Math is built and tested for XeLaTeX and LuaLaTeX. Word's and
   LibreOffice's equation editors have not been tested with it.

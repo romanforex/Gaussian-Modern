@@ -2,6 +2,103 @@
 
 **Release 0.108 · 18 October 2026**
 
+## Unreleased serif and alignment review
+
+The [enlarged comparisons and reading proof](docs/serif-alignment-proof.pdf)
+show the original OTF outlines at `lowercase-corrections` commit
+`6987019`, the preceding build with squared ends, and the rounded
+revision. The table compares this revision with the original commit.
+Counts include the missing glyph and unencoded forms.
+
+| Face | Glyphs | Revised outlines | Exports |
+| --- | ---: | ---: | --- |
+| Regular | 312 | 69 | OTF, TTF, Type 1 |
+| Italic | 311 | 15 | OTF, TTF, Type 1 |
+| Semibold | 312 | 51 | OTF, TTF, Type 1 |
+| Semibold Italic | 311 | 12 | OTF, TTF, Type 1 |
+| Math | 3,723 | 420 | OTF, TTF |
+
+Relative to the preceding alignment proof, this pass changes 38 Regular,
+30 Semibold and 175 Math outlines. The six italic exports are identical
+to that proof. All advances, kerning and OpenType layout tables are
+unchanged from that pass.
+
+- Both upright m drawings retain every point above 50 units in the
+  original masters. In the Semibold OTF the middle foot formerly dipped
+  0.953125 unit below the baseline. Its lowest point is now zero. All
+  54 feet in the 18 upright text and Math m exports, including script
+  sizes, meet zero with a horizontal tangent at both ends. The checks
+  also reject square replacements of rounded terminals.
+- `source/validate.py` and `scripts/check_type1.py` call
+  `source/alignment.py`. The checks cover every contour, including its
+  closing edge. They flag loops in a single curve and shallow straight
+  segments at least 55 units wide with a rise of up to 6 units and a
+  slope of at most 8%. Reviewed calligraphic strokes and summation bevels
+  have explicit exceptions. An additional 1,002 glyph checks across the
+  exports test the level, length and count of specific horizontal strokes.
+- Checked all 11,184 glyph entries. Compared with the branch, the only
+  advance changes are upright Ĳ, ĳ and the unencoded SS alternate in
+  Regular and Semibold, plus their seven Math copies. The strokes on
+  Ł and ł are integrated into each contour, preserving the original
+  advances. The OpenType character maps, GSUB, GDEF and MATH tables are
+  unchanged where present. The vertical extrema of nonempty source
+  outlines agree with the compiled outlines within 0.5 unit.
+- JSON and UFO builds agree on geometry and metrics. A redundant closing
+  line can be encoded differently in CFF. Both math generators reproduce
+  the edited sources. The four Type 1 fonts pass `t1lint`.
+- Run `python scripts/check_spacing.py` with the optional `uharfbuzz`
+  dependency to repeat the spacing test. It covers all 41,209 ordered
+  letter and number pairs in each of 12 text files. HarfBuzz shapes
+  the OTF and TTF pairs. The Type 1 check uses AFM kerning and ligatures.
+  Ligature substitutions are counted separately. No two-glyph pair
+  had an ink intersection above 0.1 square unit with kerning enabled.
+  The check excludes punctuation, combining sequences and Math layout.
+- Compared with the branch, 1,370 text pair values changed. This includes
+  replacing four obsolete 322-unit adjustments after the Regular Ĳ.
+  The spacing check covers Unicode letters and numbers, while the
+  master changes also include matching rules for unencoded forms.
+- The lowercase, native Unicode, dot accent, math addition and Semibold h
+  proofs pass in XeLaTeX and LuaLaTeX. The pdfLaTeX Type 1 smoke test
+  passes with the same 1.21603 pt overfull line as the original build.
+
+## Unreleased lowercase corrections and Th ligature · 21 November 2026
+
+- In the upright Regular and Semibold, 12 base letters changed outline
+  (d g h j k m n p q r s u) together with their 16 accented forms (ń ň ñ ŕ ř
+  ś š ş ú û ü ù ű ů ď ğ), 28 glyphs per style. The new `T_h` ligature brings
+  both styles to 312 glyphs. Unicode mappings and every advance width are
+  unchanged. Left side bearings change only where ink used to reach further
+  left: the Semibold p's looped tip (+9 units) and the s's bulging lower
+  terminal (+6 Regular, +2 Semibold); u and the Semibold k move by 1–2 units.
+  Italic and Semibold Italic are byte-identical to the previous build.
+- Gaussian Modern Math: the 120 copies of those letters (upright and bold,
+  accented, `ssty1`/`ssty2`) take the same outlines, scaled as before.
+  `build_native_unicode.py` then rebuilt the 50 native glyphs that use them
+  (for example ņ ŗ ũ ư ș ķ ģ ŋ, and the sans and monospace d h k m s u, which
+  are fitted to the base letters' heights). The MATH table, cmap and widths
+  are unchanged, and the math generators leave the committed sources intact.
+- `source/validate.py` now requires every head serif of r n m u p j h k d (and
+  the math font's upright and bold copies) to have a level top meeting a
+  vertical tip face, and requires `T h` to form `T_h` in `liga`. Both checks
+  reject all of the previous outlines and pass the rebuilt OTF, TTF and
+  Type 1 fonts. JSON and UFO sources agree, and identity checks pass.
+- Before/after shaping of every pair of ASCII and common accented letters
+  involving a changed glyph (2,472 pairs per style, with kerning) finds no new
+  ink overlaps; one previous overlap per style is gone.
+- Type 1 fonts and TeX files were rebuilt with FontForge 20230101 and LCDF
+  Typetools 2.110; the unchanged italic faces are byte-identical. Regular and
+  Semibold AFMs gain the `T_h` ligature and 55 and 46 kerning pairs; their TFM
+  and VF files use a new encoding, `a_7whfjk.enc`, which is T1 with `T_h` in
+  the otherwise empty Eng slot. pdfLaTeX sets the ligature for "Th", and
+  `T{}h` keeps the letters separate. `t1lint` and `scripts/check_type1.py`
+  pass.
+- `tests/lowercase-corrections.tex` compiles with XeLaTeX and LuaLaTeX
+  without missing characters, warnings or overfull boxes; the existing
+  proofs and the pdfLaTeX Type 1 smoke test also pass. See the
+  [before/after comparison](docs/lowercase-corrections-comparison.png), the
+  [enlarged outlines](docs/lowercase-corrections-outlines.png) and the
+  [heading- and reading-size proof](docs/lowercase-corrections-proof.pdf).
+
 ## Unreleased Semibold h correction · 27 October 2026
 
 - The inner ascender of upright Semibold `h` is now a straight edge from the

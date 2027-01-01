@@ -70,10 +70,10 @@
       <point x="469.36827377358486" y="452.1602830188679" type="curve"/>
     </contour>
     <contour>
-      <point x="297.1159943396226" y="450.3820754716981" type="line"/>
-      <point x="698.0751943396226" y="450.3820754716981" type="line"/>
-      <point x="689.5586000000001" y="837.5" type="line"/>
-      <point x="288.59939999999995" y="837.5" type="line"/>
+      <point x="334" y="623.61" type="line"/>
+      <point x="684" y="623.61" type="line"/>
+      <point x="693.3" y="676.15" type="line"/>
+      <point x="343.3" y="676.15" type="line"/>
     </contour>
   </outline>
 </glyph>

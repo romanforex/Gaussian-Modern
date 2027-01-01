@@ -53,7 +53,7 @@ C 64 ; WX 835 ; N at ; B 106 -21 866 723 ;
 C 65 ; WX 725 ; N A ; B 0 0 724 719 ;
 C 66 ; WX 588 ; N B ; B 23 0 607 710 ;
 C 67 ; WX 681 ; N C ; B 95 -21 731 723 ;
-C 68 ; WX 743 ; N D ; B 23 0 768 711 ;
+C 68 ; WX 743 ; N D ; B 23 0 768 710 ;
 C 69 ; WX 551 ; N E ; B 23 0 626 710 ;
 C 70 ; WX 534 ; N F ; B 23 0 626 710 ;
 C 71 ; WX 710 ; N G ; B 96 -21 753 723 ;
@@ -65,9 +65,9 @@ C 76 ; WX 555 ; N L ; B 23 0 562 710 ;
 C 77 ; WX 839 ; N M ; B 23 0 939 710 ;
 C 78 ; WX 739 ; N N ; B 22 -10 845 710 ;
 C 79 ; WX 750 ; N O ; B 96 -21 778 723 ;
-C 80 ; WX 561 ; N P ; B 23 0 632 712 ;
+C 80 ; WX 561 ; N P ; B 23 0 632 710 ;
 C 81 ; WX 755 ; N Q ; B 105 -218 894 723 ;
-C 82 ; WX 665 ; N R ; B 22 0 665 712 ;
+C 82 ; WX 665 ; N R ; B 22 0 665 710 ;
 C 83 ; WX 515 ; N S ; B 40 -21 575 723 ;
 C 84 ; WX 642 ; N T ; B 122 0 746 710 ;
 C 85 ; WX 705 ; N U ; B 132 -21 815 710 ;
@@ -131,7 +131,7 @@ C 177 ; WX 485 ; N endash ; B 95 258 491 316 ;
 C 178 ; WX 590 ; N dagger ; B 153 -165 586 710 ;
 C 179 ; WX 590 ; N daggerdbl ; B 103 -165 586 710 ;
 C 180 ; WX 257 ; N periodcentered ; B 66 199 203 316 ;
-C 182 ; WX 590 ; N paragraph ; B 140 -165 548 712 ;
+C 182 ; WX 590 ; N paragraph ; B 140 -165 548 710 ;
 C 183 ; WX 590 ; N bullet ; B 271 208 412 348 ;
 C 184 ; WX 257 ; N quotesinglbase ; B 42 -179 209 117 ;
 C 185 ; WX 444 ; N quotedblbase ; B 44 -179 394 117 ;
@@ -161,7 +161,7 @@ C 234 ; WX 975 ; N OE ; B 102 -21 1050 723 ;
 C 235 ; WX 444 ; N ordmasculine ; B 131 339 503 723 ;
 C 241 ; WX 855 ; N ae ; B 73 -16 848 528 ;
 C 245 ; WX 280 ; N dotlessi ; B 98 0 286 515 ;
-C 248 ; WX 280 ; N lslash ; B 88 0 314 745 ;
+C 248 ; WX 280 ; N lslash ; B 60 0 331 745 ;
 C 249 ; WX 543 ; N oslash ; B 42 -14 595 527 ;
 C 250 ; WX 865 ; N oe ; B 80 -14 858 528 ;
 C 251 ; WX 585 ; N germandbls ; B 68 -220 582 757 ;
@@ -183,7 +183,7 @@ C -1 ; WX 551 ; N Ecircumflex ; B 23 0 626 902 ;
 C -1 ; WX 551 ; N Edieresis ; B 23 0 626 842 ;
 C -1 ; WX 551 ; N Egrave ; B 23 0 626 902 ;
 C -1 ; WX 551 ; N Eogonek ; B 23 -169 626 710 ;
-C -1 ; WX 747 ; N Eth ; B 23 0 768 711 ;
+C -1 ; WX 747 ; N Eth ; B 23 0 768 710 ;
 C -1 ; WX 590 ; N Euro ; B 52 -21 634 723 ;
 C -1 ; WX 710 ; N Gbreve ; B 96 -21 753 902 ;
 C -1 ; WX 1031 ; N Germandbls ; B 40 -21 1090 723 ;
@@ -234,7 +234,7 @@ C -1 ; WX 590 ; N aring ; B 73 -14 587 757 ;
 C -1 ; WX 444 ; N asteriskcentered ; B 140 105 500 456 ;
 C -1 ; WX 590 ; N atilde ; B 73 -14 588 723 ;
 C -1 ; WX 619 ; N bardbl ; B 60 -165 667 745 ;
-C -1 ; WX 578 ; N blank ; B 86 -14 600 745 ;
+C -1 ; WX 578 ; N blank ; B 101 -137 476 194 ;
 C -1 ; WX 233 ; N brokenbar ; B 60 -165 282 745 ;
 C -1 ; WX 473 ; N cacute ; B 77 -14 511 745 ;
 C -1 ; WX 473 ; N ccaron ; B 77 -14 548 745 ;
@@ -329,7 +329,7 @@ C -1 ; WX 520 ; N zcaron ; B 49 0 549 745 ;
 C -1 ; WX 520 ; N zdotaccent ; B 49 0 546 710 ;
 EndCharMetrics
 StartKernData
-StartKernPairs 3391
+StartKernPairs 3709
 KPX hyphen Ydieresis -74
 KPX hyphen Yacute -74
 KPX hyphen Y -74
@@ -482,6 +482,7 @@ KPX D Acircumflex -59
 KPX D Abreve -59
 KPX D Aacute -59
 KPX D A -59
+KPX E X 20
 KPX F uring -10
 KPX F uhungarumlaut -10
 KPX F ugrave -19
@@ -721,6 +722,7 @@ KPX O A -49
 KPX P ydieresis 31
 KPX P yacute 31
 KPX P y 31
+KPX P w 23
 KPX P v 31
 KPX P q -15
 KPX P period -97
@@ -766,6 +768,23 @@ KPX P Acircumflex -102
 KPX P Abreve -102
 KPX P Aacute -102
 KPX P A -102
+KPX Q ydieresis 78
+KPX Q yacute 78
+KPX Q y 78
+KPX Q thorn 73
+KPX Q p 73
+KPX Q mu 62
+KPX Q j 238
+KPX Q germandbls 72
+KPX Q gbreve 99
+KPX Q g 99
+KPX Q fl 67
+KPX Q fi 67
+KPX Q ffl 67
+KPX Q ffi 67
+KPX Q ff 67
+KPX Q f 67
+KPX Q dotlessj 238
 KPX Q Ydieresis -28
 KPX Q Yacute -28
 KPX Q Y -28
@@ -886,6 +905,7 @@ KPX T odieresis -90
 KPX T ocircumflex -90
 KPX T oacute -90
 KPX T o -90
+KPX T icircumflex 22
 KPX T hyphen -97
 KPX T gbreve -16
 KPX T g -33
@@ -1059,6 +1079,7 @@ KPX V Udieresis 26
 KPX V Ucircumflex 26
 KPX V Uacute 26
 KPX V U 26
+KPX V Thorn 23
 KPX V Tcedilla 19
 KPX V Tcaron 19
 KPX V T 19
@@ -1100,6 +1121,7 @@ KPX V Germandbls -12
 KPX V Gbreve -31
 KPX V G -31
 KPX V F 16
+KPX V Eth 23
 KPX V Eogonek 16
 KPX V Egrave 16
 KPX V Edieresis 16
@@ -1152,6 +1174,7 @@ KPX W ocircumflex -64
 KPX W oacute -64
 KPX W o -64
 KPX W j -12
+KPX W idieresis 40
 KPX W hyphen -33
 KPX W gbreve -19
 KPX W g -38
@@ -1275,6 +1298,7 @@ KPX X odieresis -16
 KPX X ocircumflex -16
 KPX X oacute -16
 KPX X o -16
+KPX X idieresis 24
 KPX X hyphen -43
 KPX X eogonek -16
 KPX X egrave -16
@@ -1304,6 +1328,13 @@ KPX X Odieresis -38
 KPX X Ocircumflex -38
 KPX X Oacute -38
 KPX X O -38
+KPX X Igrave 21
+KPX X Idotaccent 21
+KPX X Idieresis 21
+KPX X Icircumflex 21
+KPX X Iacute 21
+KPX X IJ 21
+KPX X I 21
 KPX X Gbreve -15
 KPX X G -15
 KPX X Ccedilla -38
@@ -1318,6 +1349,7 @@ KPX X Adieresis 36
 KPX X Acircumflex 36
 KPX X Abreve 36
 KPX X Aacute 36
+KPX X AE 39
 KPX X A 36
 KPX Y zdotaccent -8
 KPX Y zcaron -8
@@ -1442,6 +1474,7 @@ KPX f yacute 38
 KPX f y 38
 KPX f w 19
 KPX f v 38
+KPX f thorn 38
 KPX f quoteright 49
 KPX f quotedblright 43
 KPX f question 2
@@ -1458,6 +1491,9 @@ KPX f lcaron 39
 KPX f lacute 39
 KPX f l 39
 KPX f k 43
+KPX f igrave 39
+KPX f idieresis 52
+KPX f icircumflex 68
 KPX f h 31
 KPX f gbreve -19
 KPX f g -19
@@ -1495,6 +1531,7 @@ KPX f Udieresis 28
 KPX f Ucircumflex 28
 KPX f Uacute 28
 KPX f U 28
+KPX f Thorn 28
 KPX f Tcedilla 21
 KPX f Tcaron 21
 KPX f T 21
@@ -1521,6 +1558,7 @@ KPX f IJ 21
 KPX f I 21
 KPX f H 19
 KPX f F 19
+KPX f Eth 28
 KPX f Eogonek 19
 KPX f Egrave 19
 KPX f Edieresis 19
@@ -1535,9 +1573,19 @@ KPX g j 16
 KPX g dotlessj 16
 KPX h X 33
 KPX i X 38
+KPX i Atilde 21
+KPX i Aring 21
+KPX i Aogonek 21
+KPX i Agrave 21
+KPX i Adieresis 21
+KPX i Acircumflex 21
+KPX i Abreve 21
+KPX i Aacute 21
+KPX i A 21
 KPX k hyphen -23
 KPX k X 64
 KPX k V -33
+KPX k Thorn 25
 KPX k Rcaron 19
 KPX k Racute 19
 KPX k R 19
@@ -1561,6 +1609,7 @@ KPX k IJ 21
 KPX k I 21
 KPX k H 19
 KPX k F 19
+KPX k Eth 25
 KPX k Eogonek 19
 KPX k Egrave 19
 KPX k Edieresis 19
@@ -1579,6 +1628,7 @@ KPX k Adieresis 43
 KPX k Acircumflex 43
 KPX k Abreve 43
 KPX k Aacute 43
+KPX k AE 46
 KPX k A 43
 KPX l X 26
 KPX m X 33
@@ -1672,7 +1722,16 @@ KPX w acircumflex -15
 KPX w abreve -15
 KPX w aacute -15
 KPX w a -15
+KPX x Zdotaccent 21
+KPX x Zcaron 21
+KPX x Zacute 21
+KPX x Z 21
 KPX x X 76
+KPX x Thorn 35
+KPX x Scedilla 21
+KPX x Scaron 21
+KPX x Sacute 21
+KPX x S 21
 KPX x Rcaron 31
 KPX x Racute 31
 KPX x R 31
@@ -1695,7 +1754,9 @@ KPX x Iacute 31
 KPX x IJ 31
 KPX x I 31
 KPX x H 31
+KPX x Germandbls 21
 KPX x F 31
+KPX x Eth 35
 KPX x Eogonek 31
 KPX x Egrave 31
 KPX x Edieresis 31
@@ -1714,6 +1775,7 @@ KPX x Adieresis 52
 KPX x Acircumflex 52
 KPX x Abreve 52
 KPX x Aacute 52
+KPX x AE 56
 KPX x A 52
 KPX y ydieresis 21
 KPX y yacute 21
@@ -1754,6 +1816,15 @@ KPX quotedblleft Abreve -54
 KPX quotedblleft Aacute -54
 KPX quotedblleft A -54
 KPX fi X 38
+KPX fi Atilde 21
+KPX fi Aring 21
+KPX fi Aogonek 21
+KPX fi Agrave 21
+KPX fi Adieresis 21
+KPX fi Acircumflex 21
+KPX fi Abreve 21
+KPX fi Aacute 21
+KPX fi A 21
 KPX fl X 26
 KPX Lslash ydieresis -48
 KPX Lslash yacute -48
@@ -1789,6 +1860,18 @@ KPX Lslash Ccedilla -15
 KPX Lslash Ccaron -15
 KPX Lslash Cacute -15
 KPX Lslash C -15
+KPX OE X 20
+KPX ordmasculine v 22
+KPX dotlessi X 44
+KPX dotlessi Atilde 21
+KPX dotlessi Aring 21
+KPX dotlessi Aogonek 21
+KPX dotlessi Agrave 21
+KPX dotlessi Adieresis 21
+KPX dotlessi Acircumflex 21
+KPX dotlessi Abreve 21
+KPX dotlessi Aacute 21
+KPX dotlessi A 21
 KPX lslash X 26
 KPX Aacute ydieresis -48
 KPX Aacute yacute -48
@@ -2515,6 +2598,15 @@ KPX Dcaron Acircumflex -59
 KPX Dcaron Abreve -59
 KPX Dcaron Aacute -59
 KPX Dcaron A -59
+KPX Eacute X 20
+KPX Ecaron X 20
+KPX Ecircumflex X 20
+KPX Edieresis X 20
+KPX Egrave X 20
+KPX Eogonek j 120
+KPX Eogonek dotlessj 120
+KPX Eogonek X 40
+KPX Eogonek J 92
 KPX Gbreve Ydieresis -28
 KPX Gbreve Yacute -28
 KPX Gbreve Y -28
@@ -3028,6 +3120,7 @@ KPX Tcaron odieresis -45
 KPX Tcaron ocircumflex -45
 KPX Tcaron oacute -45
 KPX Tcaron o -90
+KPX Tcaron icircumflex 22
 KPX Tcaron hyphen -97
 KPX Tcaron gbreve -16
 KPX Tcaron g -33
@@ -3139,6 +3232,7 @@ KPX Tcedilla odieresis -45
 KPX Tcedilla ocircumflex -45
 KPX Tcedilla oacute -45
 KPX Tcedilla o -90
+KPX Tcedilla icircumflex 22
 KPX Tcedilla hyphen -97
 KPX Tcedilla gbreve -16
 KPX Tcedilla g -33
@@ -3513,9 +3607,13 @@ KPX abreve X 28
 KPX acircumflex X 28
 KPX adieresis X 28
 KPX agrave X 28
+KPX aogonek j 48
+KPX aogonek dotlessj 48
 KPX aogonek X 28
+KPX aogonek J 47
 KPX aring X 28
 KPX atilde X 28
+KPX ccedilla v 20
 KPX dcaron X 28
 KPX dcroat X 28
 KPX eacute V -38
@@ -3523,13 +3621,135 @@ KPX ecaron V -38
 KPX ecircumflex V -38
 KPX edieresis V -38
 KPX egrave V -38
+KPX eogonek j 53
+KPX eogonek dotlessj 53
 KPX eogonek V -38
+KPX eogonek J 25
+KPX ff ydieresis 44
+KPX ff yacute 44
+KPX ff y 44
+KPX ff w 24
+KPX ff v 45
+KPX ff thorn 38
+KPX ff lslash 50
+KPX ff lcaron 50
+KPX ff lacute 50
+KPX ff l 50
+KPX ff k 50
+KPX ff igrave 39
+KPX ff idieresis 52
+KPX ff icircumflex 68
+KPX ff h 38
+KPX ff b 50
+KPX ff Ydieresis 52
+KPX ff Yacute 52
+KPX ff Y 52
+KPX ff X 48
+KPX ff W 68
+KPX ff V 73
+KPX ff Uring 38
+KPX ff Uhungarumlaut 38
+KPX ff Ugrave 38
+KPX ff Udieresis 38
+KPX ff Ucircumflex 38
+KPX ff Uacute 38
+KPX ff U 38
+KPX ff Thorn 28
+KPX ff Tcedilla 31
+KPX ff Tcaron 31
+KPX ff T 31
+KPX ff Rcaron 29
+KPX ff Racute 29
+KPX ff R 29
+KPX ff P 29
+KPX ff Ntilde 29
+KPX ff Ncaron 29
+KPX ff Nacute 29
+KPX ff N 29
+KPX ff M 26
+KPX ff Lslash 28
+KPX ff Lcaron 28
+KPX ff Lacute 28
+KPX ff L 28
+KPX ff K 28
+KPX ff Igrave 31
+KPX ff Idotaccent 31
+KPX ff Idieresis 31
+KPX ff Icircumflex 38
+KPX ff Iacute 31
+KPX ff IJ 31
+KPX ff I 31
+KPX ff H 28
+KPX ff F 28
+KPX ff Eth 28
+KPX ff Eogonek 28
+KPX ff Egrave 28
+KPX ff Edieresis 28
+KPX ff Ecircumflex 28
+KPX ff Ecaron 28
+KPX ff Eacute 28
+KPX ff E 28
+KPX ff Dcaron 28
+KPX ff D 28
+KPX ff B 28
+KPX ffi X 44
+KPX ffi Atilde 21
+KPX ffi Aring 21
+KPX ffi Aogonek 21
+KPX ffi Agrave 21
+KPX ffi Adieresis 21
+KPX ffi Acircumflex 21
+KPX ffi Abreve 21
+KPX ffi Aacute 21
+KPX ffi A 21
+KPX ffl X 32
 KPX gbreve j 16
 KPX gbreve dotlessj 16
 KPX iacute X 38
+KPX iacute Atilde 21
+KPX iacute Aring 21
+KPX iacute Aogonek 21
+KPX iacute Agrave 21
+KPX iacute Adieresis 21
+KPX iacute Acircumflex 21
+KPX iacute Abreve 21
+KPX iacute Aacute 21
+KPX iacute A 21
+KPX icircumflex idieresis 22
+KPX icircumflex icircumflex 43
 KPX icircumflex X 38
+KPX icircumflex Atilde 21
+KPX icircumflex Aring 21
+KPX icircumflex Aogonek 21
+KPX icircumflex Agrave 21
+KPX icircumflex Adieresis 21
+KPX icircumflex Acircumflex 21
+KPX icircumflex Abreve 21
+KPX icircumflex Aacute 21
+KPX icircumflex A 21
+KPX idieresis icircumflex 29
 KPX idieresis X 38
+KPX idieresis W 25
+KPX idieresis V 30
+KPX idieresis Atilde 21
+KPX idieresis Aring 21
+KPX idieresis Aogonek 21
+KPX idieresis Agrave 21
+KPX idieresis Adieresis 21
+KPX idieresis Acircumflex 21
+KPX idieresis Abreve 21
+KPX idieresis Aacute 21
+KPX idieresis A 21
 KPX igrave X 38
+KPX igrave Atilde 21
+KPX igrave Aring 21
+KPX igrave Aogonek 21
+KPX igrave Agrave 21
+KPX igrave Adieresis 21
+KPX igrave Acircumflex 21
+KPX igrave Abreve 21
+KPX igrave Aacute 21
+KPX igrave A 21
 KPX ij X 38
 KPX lacute X 26
 KPX lcaron X 26
@@ -3673,14 +3893,112 @@ KPX rcaron acircumflex -31
 KPX rcaron abreve -31
 KPX rcaron aacute -31
 KPX rcaron a -31
+KPX tcaron zero 47
+KPX tcaron zdotaccent 55
+KPX tcaron zcaron 55
+KPX tcaron zacute 55
+KPX tcaron z 55
 KPX tcaron ydieresis 151
 KPX tcaron yacute 151
 KPX tcaron y 151
+KPX tcaron x 131
+KPX tcaron w 143
 KPX tcaron v 151
+KPX tcaron uring 113
+KPX tcaron uhungarumlaut 113
+KPX tcaron ugrave 113
+KPX tcaron udieresis 113
+KPX tcaron ucircumflex 113
+KPX tcaron uacute 113
+KPX tcaron u 113
+KPX tcaron twosuperior 50
+KPX tcaron threesuperior 49
+KPX tcaron threequarters 60
+KPX tcaron thorn 105
+KPX tcaron tcedilla 104
+KPX tcaron tcaron 104
+KPX tcaron t 104
+KPX tcaron six 33
+KPX tcaron scedilla 38
+KPX tcaron scaron 38
+KPX tcaron sacute 38
+KPX tcaron s 38
+KPX tcaron rcaron 104
+KPX tcaron racute 104
+KPX tcaron r 104
+KPX tcaron p 105
+KPX tcaron ordmasculine 69
+KPX tcaron ordfeminine 71
+KPX tcaron ntilde 104
+KPX tcaron nine 48
+KPX tcaron ncaron 104
+KPX tcaron nacute 104
+KPX tcaron n 104
+KPX tcaron mu 92
+KPX tcaron m 104
+KPX tcaron lslash 29
+KPX tcaron lcaron 29
+KPX tcaron lacute 29
+KPX tcaron l 29
+KPX tcaron k 29
+KPX tcaron j 63
+KPX tcaron ij 104
+KPX tcaron igrave 104
+KPX tcaron idieresis 118
+KPX tcaron icircumflex 139
+KPX tcaron iacute 104
+KPX tcaron i 104
+KPX tcaron fl 81
+KPX tcaron fi 81
+KPX tcaron ffl 81
+KPX tcaron ffi 81
+KPX tcaron ff 81
+KPX tcaron f 81
+KPX tcaron dotlessj 63
+KPX tcaron dotlessi 104
+KPX tcaron b 29
+KPX tcaron Zdotaccent 62
+KPX tcaron Zcaron 62
+KPX tcaron Zacute 62
+KPX tcaron Z 62
+KPX tcaron Ydieresis 40
+KPX tcaron Yacute 40
+KPX tcaron Y 40
+KPX tcaron X 30
+KPX tcaron W 63
+KPX tcaron V 73
+KPX tcaron Tcedilla 96
+KPX tcaron Tcaron 96
+KPX tcaron T 96
+KPX tcaron Scedilla 65
+KPX tcaron Scaron 65
+KPX tcaron Sacute 65
+KPX tcaron S 65
+KPX tcaron Q 44
+KPX tcaron Otilde 53
+KPX tcaron Oslash 49
+KPX tcaron Ohungarumlaut 53
+KPX tcaron Ohm 43
+KPX tcaron Ograve 53
+KPX tcaron Odieresis 53
+KPX tcaron Ocircumflex 53
+KPX tcaron Oacute 53
+KPX tcaron OE 48
+KPX tcaron O 53
+KPX tcaron Germandbls 65
+KPX tcaron Gbreve 56
+KPX tcaron G 56
+KPX tcaron Eth 49
+KPX tcaron Ccedilla 56
+KPX tcaron Ccaron 57
+KPX tcaron Cacute 57
+KPX tcaron C 57
 KPX tcedilla ydieresis 31
 KPX tcedilla yacute 31
 KPX tcedilla y 31
 KPX tcedilla v 31
+KPX tcedilla j 44
+KPX tcedilla dotlessj 44
 KPX uacute X 26
 KPX ucircumflex X 26
 KPX udieresis X 26

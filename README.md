@@ -45,8 +45,8 @@ pdfLaTeX, plain TeX and PostScript: see [USAGE.md](USAGE.md).
 
 The current design keeps a distinctive A, rounded Q tails, smooth J hooks,
 refined E/F front serifs, and a slightly stronger regular lowercase l. Text
-features include kerning, common f-ligatures, tabular lining digits, and basic
-combining-mark attachment.
+features include kerning, common f-ligatures, a Th ligature in the upright
+Regular and Semibold, tabular lining digits, and basic combining-mark attachment.
 
 ## Preview
 

@@ -4,7 +4,7 @@
   <outline>
     <contour>
       <point x="42.45696" y="0.0" type="line"/>
-      <point x="138.49056" y="0.972" type="line"/>
+      <point x="138.49056" y="0.0" type="line"/>
       <point x="195.09984" y="266.328" type="line"/>
       <point x="202.17600000000002" y="266.328" type="line"/>
       <point x="257.7744" y="164.268"/>

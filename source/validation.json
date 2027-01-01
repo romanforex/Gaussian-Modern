@@ -4,69 +4,69 @@
     "glyphs": 311,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "a27f4b7e4e0942c92b2228e803bc9abd57a61152d2fd799247f44a64354a2196"
+    "sha256": "fd539eee8fea13380764ee7e023f4dc48a7d7f88142a453a64223022d8a25883"
   },
   {
     "file": "fonts/otf/GaussianModern-Regular.otf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "d67e67bf703078aecb481fbfa8320b02c803298eac17a040919576a2b0d03568"
+    "sha256": "3813246f64b0969fc985e00b63a82e73751cf9ca5baf7d3528da82fd11ff2253"
   },
   {
     "file": "fonts/otf/GaussianModern-Semibold.otf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "c11edf2fdeb3f27ed40dc08e227e87e8873802f0e268b8b8c5d69beb74d3dca3"
+    "sha256": "3e3501edb9eb64dbac5bd6786003eef9a0600f0ccfdda6e6db4781be8f328ffd"
   },
   {
     "file": "fonts/otf/GaussianModern-SemiboldItalic.otf",
     "glyphs": 311,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "fe514c1a5d8bd24ab09c58d2ad02226bba035f44d527eef3e4410fd93e07dbe5"
+    "sha256": "8bed47d27299aeb14a1bde4da66c0ec3f8b659c592c07209aaa8b1c4e6cdc1c7"
   },
   {
     "file": "fonts/otf/GaussianModernMath-Regular.otf",
     "glyphs": 3723,
     "unicode_mappings": 2078,
     "math": true,
-    "sha256": "1a6409ee353c18850e2e10cac71654580211ede85b62d8dafb08104d62e18659"
+    "sha256": "b5507ef7a3398ba02f664de4c1206d78ef8c144068403dc269473d0127170c96"
   },
   {
     "file": "fonts/ttf/GaussianModern-Italic.ttf",
     "glyphs": 311,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "49ac1317608e89ea3337d239f75bb4d38feb5caaa9b581b56f87c704384843f5"
+    "sha256": "8086cbb1cb4c885545c01e0129f8df003389d5fe9da02ef95f3a44c24b50adc3"
   },
   {
     "file": "fonts/ttf/GaussianModern-Regular.ttf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "9bb2692494f9766c3ede8a5120ecaa65577f5731607105d5a750226fcd858360"
+    "sha256": "55d61048ba966d64ac43e05eddb1777e4f5e675d3c98e67201ab0a84790f6367"
   },
   {
     "file": "fonts/ttf/GaussianModern-Semibold.ttf",
-    "glyphs": 311,
+    "glyphs": 312,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "db7672fa135a5f4d68d24154412abe9b5daf7ffdb133e5ebbb38cf044a2731a4"
+    "sha256": "021d188ba237fb2fd4651598714f9dff4f768cf1802809e40e7847346dd6e699"
   },
   {
     "file": "fonts/ttf/GaussianModern-SemiboldItalic.ttf",
     "glyphs": 311,
     "unicode_mappings": 303,
     "math": false,
-    "sha256": "77f61c254e47ffb568cebcb646152d6fb68be79cda510f6987bd4752ef07de81"
+    "sha256": "c47fa13fc856f682430223445819d5a7a420ac01bbd780479b320d3a3da85f13"
   },
   {
     "file": "fonts/ttf/GaussianModernMath-Regular.ttf",
     "glyphs": 3723,
     "unicode_mappings": 2078,
     "math": true,
-    "sha256": "f45b502bab6d10565600ca2ac33d9f86f1ce52a277283e68b219c79dd71607d7"
+    "sha256": "4ab950891c7346a678c697461f53d2e6513b1f2ef7da1c836c0bb2ea3a58f997"
   }
 ]

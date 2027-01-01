@@ -2,6 +2,56 @@
 
 ## Unreleased
 
+- Level the three feet of the upright m at zero, preserving the slight
+  swell of each tip and the original curves into the stems. Keep the
+  angled underside of the Regular i head and the soft ends of the k arms.
+  Align the p and q descenders at −228 in the uprights. Keep the italic
+  slant and the overshoots on bowls and shoulders.
+- Correct drifting head serifs and cap edges across the four text styles.
+- Carry the corrections into accented letters, ligatures, Greek, math
+  alphabets and script sizes. Correct the Semibold Italic đ crossbar and
+  the open box (U+2423), and level the small terminals in ³, ¾ and ⋑.
+- Restore the diagonal in Ł and ł without changing their widths. Give
+  upright Ĳ, ĳ and the unencoded SS alternate the right bearing of their
+  last letter, including the corresponding math forms. These are the only
+  advance changes. The text fonts also gain kerning adjustments for
+  touching letters, accents and descenders. Affected text may reflow.
+  Character maps, substitutions and MATH layout data are unchanged.
+  See the [serif and alignment proof](docs/serif-alignment-proof.pdf).
+
+- Correct the upright Regular and Semibold lowercase from the heading-size
+  review (`rn`, `sees`, `Gauge`, `Equivariant`, `Path-dependent`, `The`):
+  - **Head serifs** of r, n, m, u (both stems), p and j now use the dotless
+    i's serif, and those of h, d and k the serif of b and đ: a level top with
+    no hump, a vertical tip face, and an underside that eases into the stem.
+    The humps, hooked tips and the Semibold p's looped tip are gone. Each
+    letter keeps its leftward projection (68 units in Regular, 63.5 in
+    Semibold; the Regular m's serif now reaches as far as the n's).
+  - **Shoulders:** the inner stem edge of n, m, r, p and the Regular h runs
+    straight from the shoulder to the top, and the arch meets it in one smooth
+    curve. This removes the pinched notch and the Regular m's hairline spike
+    above its first stem. The Semibold m's second shoulder loses a small cusp.
+  - **Feet:** the r's right foot tip is square, matching the n's. The clipped
+    tips of m (Regular first-left and third-right; Semibold first-right and
+    third-left) and of the Regular k's stem foot are squared the same way.
+  - **s:** the lower curve turns into the upright terminal in one continuous
+    curve, without the flat bottom, its bump, or the tight corner.
+  - **g:** the ear leaves the bowl through a small round instead of a step,
+    tapers evenly to its tip, and its top joins the bowl without a notch.
+  - **q:** the long diagonal flare on the right of the descender foot is
+    replaced by a bracket mirrored from the left side, with a square tip at
+    the same reach.
+  - Accented forms, the math font's upright and bold copies (including script
+    sizes) and the native glyphs built from them carry the same outlines.
+    Advance widths and Unicode mappings are unchanged.
+- Add a **Th ligature** (`T_h`, in `liga`, on by default) to the upright
+  Regular and Semibold: the T's crossbar runs on to the h, which keeps its
+  full ascender. It takes T's left-side kerning and h's mark anchors. With
+  ligatures off, T–h is kerned 20 units apart. The Type 1/TeX fonts carry the
+  ligature too, in the otherwise empty Eng slot of the T1 encoding.
+- Add head-serif and Th-ligature regression checks to `source/validate.py`
+  and `scripts/check_type1.py`, and the proof `tests/lowercase-corrections.tex`.
+
 - Straighten the upright Semibold h's inner ascender, removing the inward
   pinch above its shoulder. The bold mathematical h and both script-size
   variants carry the same fix; advances and spacing are unchanged.
